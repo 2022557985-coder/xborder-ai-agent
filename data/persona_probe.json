@@ -1,0 +1,1523 @@
+[
+ {
+  "query": "最近生意咋样啊",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "近 30 天销售额 $32,395.93、订单 717 笔、净利率 25.36%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "环比 +19.3%",
+   "周转 76.5 天"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 1.6,
+  "flags": [],
+  "error": null,
+  "tag": "生意咋样"
+ },
+ {
+  "query": "货还够卖不",
+  "intent": "inventory",
+  "kind": "analysis",
+  "direct": "15 个预警 SKU 全是积压，当前没有需要补货的。",
+  "basis": [
+   "需补货 SKU 0 个（断货 0、低库存 0）",
+   "积压预警 15 个（不需补货）"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "货够不够"
+ },
+ {
+  "query": "是不是有东西快卖完了",
+  "intent": "inventory",
+  "kind": "analysis",
+  "direct": "15 个预警 SKU 全是积压，当前没有需要补货的。",
+  "basis": [
+   "需补货 SKU 0 个（断货 0、低库存 0）",
+   "积压预警 15 个（不需补货）"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 0.7,
+  "flags": [],
+  "error": null,
+  "tag": "快卖完"
+ },
+ {
+  "query": "哪个卖得最好啊",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "SKU XB-00313，售价 $20.75，销量 239。",
+  "basis": [
+   "毛利率区间 52.4% ~ 65.9%",
+   "商品 20 个",
+   "营收合计 $92,101.68"
+  ],
+  "actions": [],
+  "rows": 15,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 2.1,
+  "flags": [],
+  "error": null,
+  "tag": "谁最好卖"
+ },
+ {
+  "query": "这个月赚了多少",
+  "intent": "finance",
+  "kind": "value",
+  "direct": "净利 $35,453.59，营收 $130,718.16，最大成本项 采购成本 25.4%。",
+  "basis": [
+   "净利 $35,453.59",
+   "营收 $130,718.16",
+   "最大成本项 采购成本 25.4%"
+  ],
+  "actions": [
+   "占比最高的成本项是「采购成本」（25.4%），是降本的第一优先项"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "2026-05-25 ~ 2026-11-20",
+  "agents": [
+   "finance"
+  ],
+  "elapsed": 2.5,
+  "flags": [],
+  "error": null,
+  "tag": "赚多少"
+ },
+ {
+  "query": "有没有亏本的东西",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "全部 40 个在售商品里没有负毛利，最低的是 XB-00482（毛利率 49.25%）。",
+  "basis": [
+   "负毛利 0 个",
+   "在售商品 40 个"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 2.2,
+  "flags": [],
+  "error": null,
+  "tag": "有没有亏本"
+ },
+ {
+  "query": "快递是不是变慢了",
+  "intent": "logistics",
+  "kind": "analysis",
+  "direct": "最近 7 天营收 $7,614.12、167 单，比前 7 天（$7,998.05、161 单）转差 4.8%，单量 +3.7%。",
+  "basis": [
+   "最近 7 天营收 $7,614.12",
+   "前 7 天营收 $7,998.05",
+   "周环比 -4.8%"
+  ],
+  "actions": [
+   "将 UPS 的订单占比下调，转给延迟率更低的承运商",
+   "延迟率超标，建议对美国站核心 SKU 预置海外仓，缩短尾程时效"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "logistics"
+  ],
+  "elapsed": 1.9,
+  "flags": [],
+  "error": null,
+  "tag": "快递慢"
+ },
+ {
+  "query": "最近退货多不多",
+  "intent": "customer_service",
+  "kind": "analysis",
+  "direct": "近 2952 笔订单里退款 161 笔，占 5.45%。",
+  "basis": [
+   "退款率 5.45%",
+   "退款 161 笔 / 订单 2952 笔",
+   "质量问题 31 笔"
+  ],
+  "actions": [
+   "退款第一因是「质量问题」（31 笔），先按住它",
+   "退款率 5.45% 高于 3%，需要排查同类问题是否集中在少数 SKU"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "customer_service"
+  ],
+  "elapsed": 1.7,
+  "flags": [],
+  "error": null,
+  "tag": "退货多"
+ },
+ {
+  "query": "广告是不是花太多了",
+  "intent": "marketing",
+  "kind": "analysis",
+  "direct": "近 180 天 10 个广告活动共花费 $5,668.96，带来归因销售 $24,156.18，整体 ROAS 4.26、ACOS 23.5%，CTR 0.59%、CVR 6.5%。",
+  "basis": [
+   "总花费 $5,668.96",
+   "ACOS 23.47%",
+   "ROAS 4.26"
+  ],
+  "actions": [
+   "暂停或降价 3 个 ROAS<2 的活动，预计每月可省 $317.89",
+   "将预算向 ROAS≥3 的 7 个活动倾斜，优先 UK-厨房小电-CoreKit-SP"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "marketing"
+  ],
+  "elapsed": 0.9,
+  "flags": [],
+  "error": null,
+  "tag": "广告花多"
+ },
+ {
+  "query": "我想上点新品，卖啥好啊",
+  "intent": "product_selection",
+  "kind": "analysis",
+  "direct": "在 US 站 无线耳机 的 16 个候选 SKU 中评分排序，首选 XB-00017（净利率 44.77%，综合得分 84.6），其竞品均价 $80.33。",
+  "basis": [
+   "候选池 16 个 SKU",
+   "竞品均价 $80.33",
+   "评分区间 77.1 ~ 84.6"
+  ],
+  "actions": [
+   "优先验证 XB-00017：净利率 44.77%，保本价 $29.40"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "product_selection"
+  ],
+  "elapsed": 1.1,
+  "flags": [],
+  "error": null,
+  "tag": "上新品"
+ },
+ {
+  "query": "你好",
+  "intent": "greeting",
+  "kind": "analysis",
+  "direct": "在的，直接问就行。比如「这个月赚了多少」「货还够不够卖」「哪个卖得最好」「广告是不是花超了」，都能查。",
+  "basis": [],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [],
+  "elapsed": 0.4,
+  "flags": [
+   "无数字"
+  ],
+  "error": null,
+  "tag": "打招呼"
+ },
+ {
+  "query": "在吗",
+  "intent": "greeting",
+  "kind": "analysis",
+  "direct": "在的，直接问就行。比如「这个月赚了多少」「货还够不够卖」「哪个卖得最好」「广告是不是花超了」，都能查。",
+  "basis": [],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [],
+  "elapsed": 0.6,
+  "flags": [
+   "无数字"
+  ],
+  "error": null,
+  "tag": "在吗"
+ },
+ {
+  "query": "ACOS 有点高，咋整",
+  "intent": "marketing",
+  "kind": "analysis",
+  "direct": "暂停或降价 3 个 ROAS<2 的活动，预计每月可省 $317.89",
+  "basis": [
+   "ACOS 23.47%",
+   "ROAS 4.26",
+   "总花费 $5,668.96"
+  ],
+  "actions": [
+   "暂停或降价 3 个 ROAS<2 的活动，预计每月可省 $317.89",
+   "将预算向 ROAS≥3 的 7 个活动倾斜，优先 UK-厨房小电-CoreKit-SP"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "marketing"
+  ],
+  "elapsed": 0.8,
+  "flags": [],
+  "error": null,
+  "tag": "acos高"
+ },
+ {
+  "query": "库存周转多少天",
+  "intent": "inventory",
+  "kind": "value",
+  "direct": "库存金额 $20,986.30，低库存 0 个，断货 0 个。",
+  "basis": [
+   "库存金额 $20,986.30",
+   "低库存 0 个",
+   "断货 0 个"
+  ],
+  "actions": [
+   "15 个 SKU 可售超 120 天，占用 $9,012.54，建议做秒杀/捆绑清货"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 2.9,
+  "flags": [],
+  "error": null,
+  "tag": "周转天数"
+ },
+ {
+  "query": "哪几个 SKU 要补货",
+  "intent": "inventory",
+  "kind": "list",
+  "direct": "需补货 SKU 0 个（断货 0、低库存 0），积压预警 15 个（不需补货）。",
+  "basis": [
+   "需补货 SKU 0 个（断货 0、低库存 0）",
+   "积压预警 15 个（不需补货）"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 1.8,
+  "flags": [],
+  "error": null,
+  "tag": "补货"
+ },
+ {
+  "query": "给我个调价建议",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "当前定价偏高，可降至 $36.60 换取销量",
+  "basis": [
+   "保本价 $29.19",
+   "单件净利 $29.86",
+   "净利率 42.97%"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.60 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $22.91"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 1.2,
+  "flags": [],
+  "error": null,
+  "tag": "调价"
+ },
+ {
+  "query": "供应商哪家靠谱",
+  "intent": "supplier",
+  "kind": "analysis",
+  "direct": "按质量/交付/价格/起订量加权，前 3 名供应商为：GUA-厨房46 Trading Co.（88.6 分）、YIW-智能12 Trading Co.（87.5 分）、GUA-户外23 Electronics Co.（87.4 分）。",
+  "basis": [
+   "共评分 10 家供应商"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "supplier"
+  ],
+  "elapsed": 1.6,
+  "flags": [],
+  "error": null,
+  "tag": "供应商"
+ },
+ {
+  "query": "退款率多少",
+  "intent": "customer_service",
+  "kind": "value",
+  "direct": "退款率 5.45%，退款 161 笔 / 订单 2952 笔，质量问题 31 笔。",
+  "basis": [
+   "退款率 5.45%",
+   "退款 161 笔 / 订单 2952 笔",
+   "质量问题 31 笔"
+  ],
+  "actions": [
+   "退款第一因是「质量问题」（31 笔），先按住它",
+   "退款率 5.45% 高于 3%，需要排查同类问题是否集中在少数 SKU"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "customer_service"
+  ],
+  "elapsed": 1.0,
+  "flags": [],
+  "error": null,
+  "tag": "退款率"
+ },
+ {
+  "query": "广告和库存一起看看",
+  "intent": "inventory",
+  "kind": "analysis",
+  "direct": "共识别 15 个风险 SKU：断货 0 个、低库存 0 个、积压 15 个，涉及库存金额 $9,012.54。近 180 天 10 个广告活动共花费 $5,668.96，带来归因销售 $24,156.18，整体 ROAS 4.26、ACOS 23.5%，CTR 0.59%、CVR 6.5%。",
+  "basis": [
+   "库存金额 $20,986.30",
+   "低库存 0 个",
+   "断货 0 个"
+  ],
+  "actions": [
+   "15 个 SKU 可售超 120 天，占用 $9,012.54，建议做秒杀/捆绑清货",
+   "暂停或降价 3 个 ROAS<2 的活动，预计每月可省 $317.89"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory",
+   "marketing"
+  ],
+  "elapsed": 1.9,
+  "flags": [],
+  "error": null,
+  "tag": "广告+库存"
+ },
+ {
+  "query": "listing 有啥问题",
+  "intent": "listing",
+  "kind": "list",
+  "direct": "上架检查问题 0 个，标题长度 69 字符，关键词 10 个。",
+  "basis": [
+   "上架检查问题 0 个",
+   "标题长度 69 字符",
+   "关键词 10 个"
+  ],
+  "actions": [
+   "配置 XBORDER_LLM_API_KEY 后可自动生成多语言文案与本地化翻译"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "listing"
+  ],
+  "elapsed": 2.0,
+  "flags": [],
+  "error": null,
+  "tag": "listing问题"
+ },
+ {
+  "query": "这个 SKU 还能赚钱吗",
+  "intent": "profit",
+  "kind": "value",
+  "direct": "单件净利 $29.86，保本价 $29.19，佣金 $10.42（15%）。",
+  "basis": [
+   "单件净利 $29.86",
+   "保本价 $29.19",
+   "佣金 $10.42（15%）"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.60 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $22.91"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 1.5,
+  "flags": [],
+  "error": null,
+  "tag": "模糊指代"
+ },
+ {
+  "query": "这个月 P&L 怎么样",
+  "intent": "finance",
+  "kind": "analysis",
+  "direct": "2026-05-25 ~ 2026-11-20 营业收入 $130,718.16，净利润 $35,453.59（净利率 27.12%）。",
+  "basis": [
+   "净利 $35,453.59",
+   "营收 $130,718.16",
+   "最大成本项 采购成本 25.4%"
+  ],
+  "actions": [
+   "占比最高的成本项是「采购成本」（25.4%），是降本的第一优先项"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "2026-05-25 ~ 2026-11-20",
+  "agents": [
+   "finance"
+  ],
+  "elapsed": 1.1,
+  "flags": [],
+  "error": null,
+  "tag": "p&l"
+ },
+ {
+  "query": "帮我看下 XB-00017 的保本价",
+  "intent": "profit",
+  "kind": "value",
+  "direct": "保本价 $29.40，单件净利 $33.25，佣金 $11.14（15%）。",
+  "basis": [
+   "保本价 $29.40",
+   "单件净利 $33.25",
+   "佣金 $11.14（15%）"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.86 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $25.82"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 2.8,
+  "flags": [],
+  "error": null,
+  "tag": "保本价"
+ },
+ {
+  "query": "十万火急，有个差评怎么办",
+  "intent": "customer_service",
+  "kind": "analysis",
+  "direct": "要求客户提供照片，确认后直接补发，不要求寄回（客单价低于 30 美元时）",
+  "basis": [
+   "退款 Top1 质量问题 31 笔"
+  ],
+  "actions": [
+   "要求客户提供照片，确认后直接补发，不要求寄回（客单价低于 30 美元时）"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "customer_service"
+  ],
+  "elapsed": 1.7,
+  "flags": [],
+  "error": null,
+  "tag": "差评"
+ },
+ {
+  "query": "库存周传天数是多少",
+  "intent": "inventory",
+  "kind": "value",
+  "direct": "库存金额 $20,986.30，低库存 0 个，断货 0 个。",
+  "basis": [
+   "库存金额 $20,986.30",
+   "低库存 0 个",
+   "断货 0 个"
+  ],
+  "actions": [
+   "15 个 SKU 可售超 120 天，占用 $9,012.54，建议做秒杀/捆绑清货"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 1.9,
+  "flags": [],
+  "error": null,
+  "tag": "错别字"
+ },
+ {
+  "query": "listing 标题能不能再优化下",
+  "intent": "listing",
+  "kind": "analysis",
+  "direct": "XB-00121 已完成 English 文案：标题 69 字符、5 条卖点、10 个关键词。",
+  "basis": [
+   "标题长度 69 字符",
+   "上架检查问题 0 个",
+   "关键词 10 个"
+  ],
+  "actions": [
+   "配置 XBORDER_LLM_API_KEY 后可自动生成多语言文案与本地化翻译"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "listing"
+  ],
+  "elapsed": 1.1,
+  "flags": [],
+  "error": null,
+  "tag": "中英混"
+ },
+ {
+  "query": "这周挣着钱了吗",
+  "intent": "finance",
+  "kind": "analysis",
+  "direct": "2026-05-25 ~ 2026-11-20 营业收入 $130,718.16，净利润 $35,453.59（净利率 27.12%）。",
+  "basis": [
+   "净利 $35,453.59",
+   "营收 $130,718.16",
+   "最大成本项 采购成本 25.4%"
+  ],
+  "actions": [
+   "占比最高的成本项是「采购成本」（25.4%），是降本的第一优先项"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "2026-05-25 ~ 2026-11-20",
+  "agents": [
+   "finance"
+  ],
+  "elapsed": 1.0,
+  "flags": [],
+  "error": null,
+  "tag": "挣钱了没"
+ },
+ {
+  "query": "我这店是不是有啥毛病",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "结论：还能干，但要先处理 积压占用 $9,012.54；净利率 27.1%、营收环比 +19.3%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "环比 +19.3%",
+   "周转 76.5 天"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 1.5,
+  "flags": [],
+  "error": null,
+  "tag": "店有毛病"
+ },
+ {
+  "query": "跟上周比好点没",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "最近 7 天营收 $7,614.12、167 单，比前 7 天（$7,998.05、161 单）转差 4.8%，单量 +3.7%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "周环比 -4.8%",
+   "环比 +19.3%"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 1.9,
+  "flags": [],
+  "error": null,
+  "tag": "比上周"
+ },
+ {
+  "query": "压着的那批货咋处理",
+  "intent": "inventory",
+  "kind": "analysis",
+  "direct": "积压 15 个 SKU，占用 $9,012.54。",
+  "basis": [
+   "积压 15 个",
+   "最长可售 999 天",
+   "占用 $9,012.54"
+  ],
+  "actions": [
+   "15 个 SKU 可售超 120 天，占用 $9,012.54，建议做秒杀/捆绑清货"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 0.7,
+  "flags": [],
+  "error": null,
+  "tag": "压着的货"
+ },
+ {
+  "query": "单子老是不动是咋回事",
+  "intent": "order",
+  "kind": "analysis",
+  "direct": "当前共 2952 笔订单，状态分布 {'in_transit': 171, 'refunded': 141, 'pending': 39, 'processing': 48, 'delivered': 2553}。",
+  "basis": [
+   "总订单 2952",
+   "待发货 48 笔",
+   "延迟率 8.97%"
+  ],
+  "actions": [
+   "48 笔订单超过 2 天未发货，需当天处理，否则影响店铺绩效指标",
+   "物流延迟率 8.97% 已超 5% 警戒线，建议切换承运商或改走海外仓"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "order"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "单子不动"
+ },
+ {
+  "query": "老外给差评说啥了",
+  "intent": "customer_service",
+  "kind": "analysis",
+  "direct": "近 180 天退款原因 Top3 为 质量问题31笔, 重复下单24笔, 尺寸不符23笔。",
+  "basis": [
+   "退款 Top1 质量问题 31 笔"
+  ],
+  "actions": [
+   "要求客户提供照片，确认后直接补发，不要求寄回（客单价低于 30 美元时）"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "customer_service"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "老外吐槽"
+ },
+ {
+  "query": "我还能再上几个款",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "成本结构：采购 $16.60、头程 $1.38、佣金 $10.42、履约 $3.26、广告 $6.95、退货 $1.01。在 US 站 无线耳机 的 16 个候选 SKU 中评分排序，首选 XB-00017（净利率 44.77%，综合得分 84.6），其竞品均价 $80.33。",
+  "basis": [
+   "单件净利 $29.86",
+   "保本价 $29.19",
+   "净利率 42.97%"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.60 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $22.91"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit",
+   "product_selection"
+  ],
+  "elapsed": 0.8,
+  "flags": [],
+  "error": null,
+  "tag": "还能上几款"
+ },
+ {
+  "query": "这链接点进来的人多吗",
+  "intent": "listing",
+  "kind": "analysis",
+  "direct": "XB-00121 已完成 English 文案：标题 69 字符、5 条卖点、10 个关键词。",
+  "basis": [
+   "关键词 10 个",
+   "标题长度 69 字符",
+   "上架检查问题 0 个"
+  ],
+  "actions": [
+   "配置 XBORDER_LLM_API_KEY 后可自动生成多语言文案与本地化翻译"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "listing"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "点进来的人"
+ },
+ {
+  "query": "别人家这个卖多少钱",
+  "intent": "market_research",
+  "kind": "value",
+  "direct": "本站该品类我方销售额 $69,293.42，竞品抽样 32 个，均价 $80.33，竞品平均评论数 27,035，平均评分 4.26。",
+  "basis": [
+   "本站该品类我方销售额 $69,293.42",
+   "竞品抽样 32 个，均价 $80.33",
+   "竞品平均评论数 27,035，平均评分 4.26"
+  ],
+  "actions": [
+   "竞争激烈（平均评论 27,035 条），建议从细分场景切入而非正面拼主关键词",
+   "价格带偏高（均价 $80.33），需确认目标客群支付意愿与退货成本"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "market_research"
+  ],
+  "elapsed": 0.7,
+  "flags": [],
+  "error": null,
+  "tag": "别人家价格"
+ },
+ {
+  "query": "急！有个单子一周没动了",
+  "intent": "order",
+  "kind": "analysis",
+  "direct": "当前共 2952 笔订单，状态分布 {'in_transit': 171, 'refunded': 141, 'pending': 39, 'processing': 48, 'delivered': 2553}。",
+  "basis": [
+   "总订单 2952",
+   "待发货 48 笔",
+   "延迟率 8.97%"
+  ],
+  "actions": [
+   "48 笔订单超过 2 天未发货，需当天处理，否则影响店铺绩效指标",
+   "物流延迟率 8.97% 已超 5% 警戒线，建议切换承运商或改走海外仓"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "order"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "一周没动"
+ },
+ {
+  "query": "这个月是不是白忙活了",
+  "intent": "finance",
+  "kind": "analysis",
+  "direct": "2026-05-25 ~ 2026-11-20 营业收入 $130,718.16，净利润 $35,453.59（净利率 27.12%）。",
+  "basis": [
+   "净利 $35,453.59",
+   "营收 $130,718.16",
+   "最大成本项 采购成本 25.4%"
+  ],
+  "actions": [
+   "占比最高的成本项是「采购成本」（25.4%），是降本的第一优先项"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "2026-05-25 ~ 2026-11-20",
+  "agents": [
+   "finance"
+  ],
+  "elapsed": 0.4,
+  "flags": [],
+  "error": null,
+  "tag": "白忙活"
+ },
+ {
+  "query": "哪几单还在路上飘着",
+  "intent": "order",
+  "kind": "analysis",
+  "direct": "当前共 2952 笔订单，状态分布 {'in_transit': 171, 'refunded': 141, 'pending': 39, 'processing': 48, 'delivered': 2553}。",
+  "basis": [
+   "总订单 2952",
+   "待发货 48 笔",
+   "延迟率 8.97%"
+  ],
+  "actions": [
+   "48 笔订单超过 2 天未发货，需当天处理，否则影响店铺绩效指标",
+   "物流延迟率 8.97% 已超 5% 警戒线，建议切换承运商或改走海外仓"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "order"
+  ],
+  "elapsed": 0.4,
+  "flags": [],
+  "error": null,
+  "tag": "路上飘着"
+ },
+ {
+  "query": "手头这几款哪个该砍",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "按「卖得少 + 毛利低 + 压着货」排下来，最该先砍的是 XB-00411：销量 33 件、毛利率 52.9%、可售 160 天。",
+  "basis": [
+   "首名毛利率 52.9%",
+   "首名销量 33 件",
+   "淘汰候选 5 个"
+  ],
+  "actions": [],
+  "rows": 5,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.6,
+  "flags": [],
+  "error": null,
+  "tag": "该砍的款"
+ },
+ {
+  "query": "客人骂我们啥了",
+  "intent": "customer_service",
+  "kind": "analysis",
+  "direct": "近 180 天退款原因 Top3 为 质量问题31笔, 重复下单24笔, 尺寸不符23笔。",
+  "basis": [
+   "退款 Top1 质量问题 31 笔"
+  ],
+  "actions": [
+   "按标准话术回复并在 24 小时内跟进"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "customer_service"
+  ],
+  "elapsed": 0.4,
+  "flags": [],
+  "error": null,
+  "tag": "客人骂啥"
+ },
+ {
+  "query": "货堆那儿会不会放坏",
+  "intent": "inventory",
+  "kind": "analysis",
+  "direct": "积压 15 个 SKU，占用 $9,012.54。",
+  "basis": [
+   "积压 15 个",
+   "最长可售 999 天",
+   "占用 $9,012.54"
+  ],
+  "actions": [
+   "15 个 SKU 可售超 120 天，占用 $9,012.54，建议做秒杀/捆绑清货"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 0.2,
+  "flags": [],
+  "error": null,
+  "tag": "堆着会烂"
+ },
+ {
+  "query": "厂里那边靠得住吗",
+  "intent": "supplier",
+  "kind": "analysis",
+  "direct": "按质量/交付/价格/起订量加权，前 3 名供应商为：GUA-厨房46 Trading Co.（88.6 分）、YIW-智能12 Trading Co.（87.5 分）、GUA-户外23 Electronics Co.（87.4 分）。",
+  "basis": [
+   "共评分 10 家供应商"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "supplier"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "厂里靠得住"
+ },
+ {
+  "query": "这买卖还能干下去吗",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "结论：还能干，但要先处理 积压占用 $9,012.54；净利率 27.1%、营收环比 +19.3%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "环比 +19.3%",
+   "判词依据：净利率 27.1%，环比 +19.3%"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 0.4,
+  "flags": [],
+  "error": null,
+  "tag": "还能干吗"
+ },
+ {
+  "query": "广告投的钱打水漂没",
+  "intent": "marketing",
+  "kind": "analysis",
+  "direct": "近 180 天 10 个广告活动共花费 $5,668.96，带来归因销售 $24,156.18，整体 ROAS 4.26、ACOS 23.5%，CTR 0.59%、CVR 6.5%。",
+  "basis": [
+   "总花费 $5,668.96",
+   "ACOS 23.47%",
+   "ROAS 4.26"
+  ],
+  "actions": [
+   "暂停或降价 3 个 ROAS<2 的活动，预计每月可省 $317.89",
+   "将预算向 ROAS≥3 的 7 个活动倾斜，优先 UK-厨房小电-CoreKit-SP"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "marketing"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "打水漂"
+ },
+ {
+  "query": "这几个里哪个留着没意思",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "XB-00121：成本结构：采购 $16.60、头程 $1.38、佣金 $10.42、履约 $3.26、广告 $6.95、退货 $1.01。",
+  "basis": [
+   "单件净利 $29.86",
+   "保本价 $29.19",
+   "净利率 42.97%"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.60 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $22.91"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "留着没意思"
+ },
+ {
+  "query": "生意还能撑一阵吗",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "近 30 天销售额 $32,395.93、订单 717 笔、净利率 25.36%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "环比 +19.3%",
+   "周转 76.5 天"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "撑一阵"
+ },
+ {
+  "query": "跟上礼拜比是不是差了",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "最近 7 天营收 $7,614.12、167 单，比前 7 天（$7,998.05、161 单）转差 4.8%，单量 +3.7%。",
+  "basis": [
+   "最近 7 天营收 $7,614.12",
+   "Top5 集中度 40.5%",
+   "周转 76.5 天"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "上礼拜"
+ },
+ {
+  "query": "哪些货一直压着没出",
+  "intent": "inventory",
+  "kind": "list",
+  "direct": "库存 · 共 15 个。积压 15 个，最长可售 999 天",
+  "basis": [
+   "积压 15 个",
+   "最长可售 999 天",
+   "占用 $9,012.54"
+  ],
+  "actions": [],
+  "rows": 15,
+  "cols": [
+   "SKU",
+   "品名",
+   "在库",
+   "可售天数",
+   "风险",
+   "建议"
+  ],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "一直压着"
+ },
+ {
+  "query": "有没有做一单赔一单的",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "全部 40 个在售商品里没有负毛利，最低的是 XB-00482（毛利率 49.25%）。",
+  "basis": [
+   "负毛利 0 个",
+   "在售商品 40 个"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.2,
+  "flags": [],
+  "error": null,
+  "tag": "做一单赔一单"
+ },
+ {
+  "query": "出货最猛的是哪个",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "SKU XB-00313，售价 $20.75，销量 239。",
+  "basis": [
+   "毛利率区间 52.4% ~ 65.9%",
+   "商品 20 个",
+   "营收合计 $92,101.68"
+  ],
+  "actions": [],
+  "rows": 15,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "出货最猛"
+ },
+ {
+  "query": "哪些快没货了得补",
+  "intent": "inventory",
+  "kind": "list",
+  "direct": "需补货 SKU 0 个（断货 0、低库存 0），积压预警 15 个（不需补货）。",
+  "basis": [
+   "需补货 SKU 0 个（断货 0、低库存 0）",
+   "积压预警 15 个（不需补货）"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "inventory"
+  ],
+  "elapsed": 0.2,
+  "flags": [],
+  "error": null,
+  "tag": "快没货"
+ },
+ {
+  "query": "这事该咋弄",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "积压库存 $9,012.54，做捆绑促销可释放现金流",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "周转 76.5 天",
+   "30 天营收 $32,395.93"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 0.2,
+  "flags": [],
+  "error": null,
+  "tag": "该咋弄"
+ },
+ {
+  "query": "哪个走得最快",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "SKU XB-00313，售价 $20.75，销量 239。",
+  "basis": [
+   "毛利率区间 52.4% ~ 65.9%",
+   "商品 20 个",
+   "营收合计 $92,101.68"
+  ],
+  "actions": [],
+  "rows": 15,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "出得最快"
+ },
+ {
+  "query": "不打算留的是哪几个",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "按「卖得少 + 毛利低 + 压着货」排下来，最该先砍的是 XB-00411：销量 33 件、毛利率 52.9%、可售 160 天。",
+  "basis": [
+   "首名毛利率 52.9%",
+   "首名销量 33 件",
+   "淘汰候选 5 个"
+  ],
+  "actions": [],
+  "rows": 5,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "不打算留"
+ },
+ {
+  "query": "干一单亏一次的有没有",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "全部 40 个在售商品里没有负毛利，最低的是 XB-00482（毛利率 49.25%）。",
+  "basis": [
+   "负毛利 0 个",
+   "在售商品 40 个"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.4,
+  "flags": [],
+  "error": null,
+  "tag": "干一单亏一次"
+ },
+ {
+  "query": "折腾半天落着钱没",
+  "intent": "finance",
+  "kind": "analysis",
+  "direct": "2026-05-25 ~ 2026-11-20 营业收入 $130,718.16，净利润 $35,453.59（净利率 27.12%）。",
+  "basis": [
+   "净利 $35,453.59",
+   "营收 $130,718.16",
+   "最大成本项 采购成本 25.4%"
+  ],
+  "actions": [
+   "占比最高的成本项是「采购成本」（25.4%），是降本的第一优先项"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "2026-05-25 ~ 2026-11-20",
+  "agents": [
+   "finance"
+  ],
+  "elapsed": 0.4,
+  "flags": [],
+  "error": null,
+  "tag": "折腾半天"
+ },
+ {
+  "query": "最近是不是不行了",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "近 30 天销售额 $32,395.93、订单 717 笔、净利率 25.36%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "环比 +19.3%",
+   "周转 76.5 天"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "最近不行了"
+ },
+ {
+  "query": "跟早先比有没有起色",
+  "intent": "business_analyst",
+  "kind": "analysis",
+  "direct": "最近 7 天营收 $7,614.12、167 单，比前 7 天（$7,998.05、161 单）转差 4.8%，单量 +3.7%。",
+  "basis": [
+   "Top5 集中度 40.5%",
+   "最近 7 天营收 $7,614.12",
+   "环比 +19.3%"
+  ],
+  "actions": [
+   "积压库存 $9,012.54，做捆绑促销可释放现金流"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "business_analyst"
+  ],
+  "elapsed": 0.5,
+  "flags": [],
+  "error": null,
+  "tag": "跟早先比"
+ },
+ {
+  "query": "上游别掉链子吧",
+  "intent": "supplier",
+  "kind": "analysis",
+  "direct": "按质量/交付/价格/起订量加权，前 3 名供应商为：GUA-厨房46 Trading Co.（88.6 分）、YIW-智能12 Trading Co.（87.5 分）、GUA-户外23 Electronics Co.（87.4 分）。",
+  "basis": [
+   "共评分 10 家供应商"
+  ],
+  "actions": [],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "supplier"
+  ],
+  "elapsed": 0.2,
+  "flags": [],
+  "error": null,
+  "tag": "上游掉链子"
+ },
+ {
+  "query": "这几个里挑个出得最快的",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "利润计算 · 共 20 个，展示前 15 条。毛利率区间 52.4% ~ 65.9%，商品 20 个",
+  "basis": [
+   "毛利率区间 52.4% ~ 65.9%",
+   "商品 20 个",
+   "营收合计 $92,101.68"
+  ],
+  "actions": [],
+  "rows": 15,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.1,
+  "flags": [],
+  "error": null,
+  "tag": "挑个出得最快"
+ },
+ {
+  "query": "哪个卖得最好啊",
+  "intent": "profit",
+  "kind": "list",
+  "direct": "SKU XB-00313，售价 $20.75，销量 239。",
+  "basis": [
+   "毛利率区间 52.4% ~ 65.9%",
+   "商品 20 个",
+   "营收合计 $92,101.68"
+  ],
+  "actions": [],
+  "rows": 15,
+  "cols": [
+   "SKU",
+   "品名",
+   "售价",
+   "销量",
+   "营收",
+   "毛利率%"
+  ],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.2,
+  "flags": [],
+  "error": null,
+  "tag": "第一问"
+ },
+ {
+  "query": "那第二个呢",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "列表第 2 个是 XB-00121，成本结构：采购 $16.60、头程 $1.38、佣金 $10.42、履约 $3.26、广告 $6.95、退货 $1.01。",
+  "basis": [
+   "单件净利 $29.86",
+   "保本价 $29.19",
+   "佣金 $10.42（15%）"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.60 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $22.91"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "第二问-序数"
+ },
+ {
+  "query": "换成 US 站呢",
+  "intent": "profit",
+  "kind": "analysis",
+  "direct": "XB-00121：成本结构：采购 $16.60、头程 $1.38、佣金 $10.42、履约 $3.26、广告 $6.95、退货 $1.01。",
+  "basis": [
+   "佣金 $10.42（15%）",
+   "保本价 $29.19",
+   "净利率 42.97%"
+  ],
+  "actions": [
+   "当前定价偏高，可降至 $36.60 换取销量",
+   "最敏感因素是「广告花费翻倍」，发生时单件净利降至 $22.91"
+  ],
+  "rows": 0,
+  "cols": [],
+  "period": "",
+  "agents": [
+   "profit"
+  ],
+  "elapsed": 0.3,
+  "flags": [],
+  "error": null,
+  "tag": "第三问-换站"
+ }
+]

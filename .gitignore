@@ -1,0 +1,52 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 环境与密钥：真实密钥绝不入库，只留模板 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- 本地运行产物（数据库、日志、临时取数结果）----------
+data/*
+!data/intent/
+!data/intent/**
+!data/probe100.json
+!data/probe100.txt
+!data/persona_probe.json
+*.log
+*.db
+*.db-wal
+*.db-shm
+
+# ---------- 模型权重：单文件 92MB，不入库；用 scripts/train_intent_clf.py 重训 ----------
+# labels.json / metrics.json 保留，指标可追溯
+models/**/*.pt
+models/**/*.bin
+models/**/*.safetensors
+models/**/*.onnx
+
+# ---------- 前端依赖与构建产物 ----------
+web/node_modules/
+web/dist/
+web/.vite/
+web/*.tsbuildinfo
+
+# ---------- 开发期一次性校验脚本 ----------
+_chk*.py
+_chk*.txt
+_chk*.json
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+desktop.ini

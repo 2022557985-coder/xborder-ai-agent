@@ -1,0 +1,26 @@
+fastapi>=0.110
+uvicorn>=0.27
+sqlalchemy>=2.0
+pandas>=2.0
+openai>=1.30
+langchain>=0.3
+langgraph>=0.2
+streamlit>=1.35
+plotly>=5.20
+httpx>=0.27
+python-dotenv>=1.0
+pytest>=8.0
+
+# 生产数据库（PostgreSQL，psycopg3 驱动）
+psycopg[binary]>=3.2
+
+# 异步任务队列
+celery>=5.4
+redis>=5.0
+
+# 迁移工具
+alembic>=1.13
+
+# 密码哈希与 JWT（C0.3/C1 认证基础设施）
+argon2-cffi>=23.3
+PyJWT>=2.8

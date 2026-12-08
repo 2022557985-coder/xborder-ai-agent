@@ -1,0 +1,35 @@
+{
+ "intents": [
+  "business_analyst",
+  "customer_service",
+  "finance",
+  "full_flow",
+  "greeting",
+  "inventory",
+  "listing",
+  "logistics",
+  "market_research",
+  "marketing",
+  "order",
+  "out_of_scope",
+  "product_selection",
+  "profit",
+  "supplier"
+ ],
+ "shapes": [
+  "analysis",
+  "list",
+  "value"
+ ],
+ "facets": [
+  "action",
+  "best",
+  "delist",
+  "general",
+  "loss",
+  "overstock",
+  "restock",
+  "trend",
+  "verdict"
+ ]
+}

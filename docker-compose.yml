@@ -1,0 +1,119 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: xborder-db
+    environment:
+      POSTGRES_USER: xborder
+      POSTGRES_PASSWORD: xborder_dev_pwd
+      POSTGRES_DB: xborder
+      TZ: Asia/Shanghai
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U xborder -d xborder"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: xborder-redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6380:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: xborder-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./data/public:/app/data/public
+    environment: &app_env
+      XBORDER_DB_URL: postgresql+psycopg://xborder:xborder_dev_pwd@db:5432/xborder
+      XBORDER_DATA_MODE: MOCK
+      XBORDER_ENV: ${XBORDER_ENV:-development}
+      # CORS 白名单：逗号分隔。留空时开发环境用本机默认地址，生产环境等于禁用跨域
+      XBORDER_CORS_ORIGINS: ${XBORDER_CORS_ORIGINS:-}
+      # 空库首次启动时自动灌 MOCK 数据；已有数据的库不会重复灌
+      XBORDER_AUTO_SEED: ${XBORDER_AUTO_SEED:-true}
+      XBORDER_LLM_PROVIDER: qwen
+      XBORDER_REDIS_URL: redis://redis:6379/0
+      XBORDER_QUEUE_NAME: xborder
+      XBORDER_QUEUE_ENABLED: "true"
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      VIRTAICLOUD_API_KEY: ${VIRTAICLOUD_API_KEY:-}
+      VIRTAICLOUD_BASE_URL: ${VIRTAICLOUD_BASE_URL:-}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    # 表结构与种子数据由 app 启动时的 lifespan -> bootstrap_database() 完成，
+    # 不再需要手工执行 scripts/init_db.py。空卷/已有卷都能正确启动。
+    command: ["uvicorn", "app.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5).status == 200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+    restart: unless-stopped
+
+  worker:
+    build: .
+    container_name: xborder-worker
+    volumes:
+      - ./data:/app/data
+      - ./data/public:/app/data/public
+    environment: *app_env
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    # worker 不跑 FastAPI 的 lifespan，所以显式做一次引导；
+    # 与 api 并发启动时由 PostgreSQL advisory lock 串行化，不会重复建表。
+    command: ["sh", "-c",
+              "python -c 'from app.db.bootstrap import bootstrap_database; bootstrap_database()' && \
+               celery -A app.queue.celery_app:celery_app worker --loglevel=info --concurrency=2 -Q xborder"]
+    healthcheck:
+      test: ["CMD-SHELL",
+             "python -c 'from app.queue.celery_app import celery_app; import sys; sys.exit(0 if celery_app.control.inspect(timeout=3).ping() else 1)'"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+
+  ui:
+    build: .
+    container_name: xborder-ui
+    command: ["streamlit", "run", "streamlit_app.py", "--server.port", "8501",
+              "--server.address", "0.0.0.0", "--server.headless", "true"]
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./data/public:/app/data/public
+    environment: *app_env
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:

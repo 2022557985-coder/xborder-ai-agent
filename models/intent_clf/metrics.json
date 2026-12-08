@@ -1,0 +1,94 @@
+{
+ "base": "BAAI/bge-small-zh-v1.5",
+ "train": 5644,
+ "dev": 68,
+ "test": 69,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.7112,
+   "dev_primary_acc": 0.3971,
+   "dev_shape_acc": 0.7794,
+   "dev_facet_acc": 0.0441,
+   "dev_label_f1": 0.3699,
+   "threshold": 0.3,
+   "seconds": 105.2
+  },
+  {
+   "epoch": 2,
+   "loss": 0.307,
+   "dev_primary_acc": 0.8235,
+   "dev_shape_acc": 0.7941,
+   "dev_facet_acc": 0.0588,
+   "dev_label_f1": 0.7922,
+   "threshold": 0.35,
+   "seconds": 98.4
+  },
+  {
+   "epoch": 3,
+   "loss": 0.1917,
+   "dev_primary_acc": 0.9853,
+   "dev_shape_acc": 0.7353,
+   "dev_facet_acc": 0.0882,
+   "dev_label_f1": 0.929,
+   "threshold": 0.4,
+   "seconds": 101.4
+  },
+  {
+   "epoch": 4,
+   "loss": 0.1446,
+   "dev_primary_acc": 0.9853,
+   "dev_shape_acc": 0.75,
+   "dev_facet_acc": 0.0882,
+   "dev_label_f1": 0.9396,
+   "threshold": 0.6,
+   "seconds": 98.8
+  },
+  {
+   "epoch": 5,
+   "loss": 0.1239,
+   "dev_primary_acc": 0.9706,
+   "dev_shape_acc": 0.7941,
+   "dev_facet_acc": 0.0735,
+   "dev_label_f1": 0.9172,
+   "threshold": 0.3,
+   "seconds": 99.8
+  },
+  {
+   "epoch": 6,
+   "loss": 0.1168,
+   "dev_primary_acc": 1.0,
+   "dev_shape_acc": 0.7941,
+   "dev_facet_acc": 0.0735,
+   "dev_label_f1": 0.9474,
+   "threshold": 0.55,
+   "seconds": 100.5
+  },
+  {
+   "epoch": 7,
+   "loss": 0.1138,
+   "dev_primary_acc": 0.9853,
+   "dev_shape_acc": 0.7647,
+   "dev_facet_acc": 0.0882,
+   "dev_label_f1": 0.9404,
+   "threshold": 0.5,
+   "seconds": 121.0
+  }
+ ],
+ "threshold": 0.55,
+ "best_dev_label_f1": 0.9474,
+ "test_intent_acc": 0.9855,
+ "test_shape_acc": 0.8696,
+ "test_label_f1": 0.9682,
+ "test_facet_acc": 0.058,
+ "test_wrong": [
+  {
+   "text": "给个处理思路",
+   "want": [
+    "business_analyst"
+   ],
+   "got": "order",
+   "conf": 0.073
+  }
+ ]
+}

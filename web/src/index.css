@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   设计 Token
+   品牌色 indigo #4F46E5，语义色固定四档，深色侧栏 + 浅色内容区
+   ============================================================ */
+:root {
+  --canvas: #f6f7f9;
+  --surface: #ffffff;
+  --surface-muted: #f9fafb;
+  --line: #e7e9ee;
+  --line-strong: #d5d8e0;
+  --ink: #0f172a;
+  --ink-soft: #475467;
+  --ink-muted: #8b93a7;
+
+  --brand: #4f46e5;
+  --brand-hover: #4338ca;
+  --brand-soft: #eef2ff;
+  --brand-ink: #3730a3;
+
+  --success: #0e9f6e;
+  --success-soft: #e7f7f1;
+  --warning: #d97706;
+  --warning-soft: #fef5e7;
+  --danger: #dc2626;
+  --danger-soft: #fdecec;
+  --info: #0284c7;
+  --info-soft: #e6f4fb;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* 根滚动容器也锁死：只锁 body 时，个别页面（如关键词研究的长列表）仍会把
+   html 的滚动区撑高，让整页能滚出一屏空白。页面滚动统一交给 <main>。 */
+html {
+  overflow: hidden;
+}
+
+/* Tailwind 的 sr-only 是「绝对定位 + 不设坐标」，会沿用静态位置。
+   当它出现在可滚动列表的靠后条目里、而祖先链上没有定位元素时，
+   包含块会一路退到根元素，于是把文档滚动高度撑大几千像素（关键词研究页实测 2550px）。
+   这里把坐标钉在包含块左上角：它本来就不可见，屏幕阅读器照样能读到。 */
+.sr-only {
+  top: 0;
+  left: 0;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-size: 16px;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* 骨架已锁死视口（h-screen），滚动交给 <main>。
+     个别页面里超长列表会把文档撑高，导致整页能滚出一屏空白，这里直接锁死文档滚动。 */
+  overflow: hidden;
+}
+
+/* 数字统一等宽，表格与 KPI 对齐更整齐 */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+/* 滚动条：细、低对比，不抢视觉 */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8dbe3;
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b9bfcc;
+  background-clip: content-box;
+  border: 3px solid transparent;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  background-clip: content-box;
+  border: 3px solid transparent;
+}
+
+/* 焦点可见但克制 */
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .card {
+    @apply rounded-lg border border-line bg-surface shadow-card;
+  }
+  .card-hover {
+    @apply transition-shadow duration-200 hover:shadow-raised;
+  }
+  .divide-line > * + * {
+    border-top: 1px solid var(--line);
+  }
+  .label-caps {
+    @apply text-2xs font-semibold uppercase tracking-wider text-ink-muted;
+  }
+  .skeleton {
+    @apply relative overflow-hidden rounded bg-[#eef0f4];
+  }
+  .skeleton::after {
+    content: '';
+    @apply absolute inset-0 -translate-x-full;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+    animation: shimmer 1.4s infinite;
+  }
+}
+
+/* Recharts 走统一网格色，避免默认样式割裂 */
+.recharts-cartesian-grid line {
+  stroke: #eef0f4;
+}
+.recharts-text {
+  fill: var(--ink-muted);
+  font-size: 12px;
+}
+.recharts-tooltip-wrapper {
+  outline: none;
+}

@@ -1,0 +1,111 @@
+P01      profit           c=0.90 k=analysis t=11750ms | XB-00017 到底赚不赚钱            | XB-00017 售价 $74.27，单件净利 $33.25，净利率 44.77%。
+P02      profit           c=0.99 k=value    t=  100ms | 这个商品卖一件能剩多少                | 单件净利 $29.86，保本价 $29.19，佣金 $10.42（15%）。
+P03      profit           c=0.99 k=value    t=   80ms | 保本价是多少                     | 保本价 $29.19，单件净利 $29.86，佣金 $10.42（15%）。
+P04      profit           c=0.90 k=value    t=   86ms | 如果把采购价压 10%，净利能提多少         | 净利率 42.97%，佣金 $10.42（15%），单件净利 $29.86。
+P05      profit           c=0.98 k=value    t=   80ms | 广告费率到多少就会亏                 | 单件净利 $29.86，保本价 $29.19，佣金 $10.42（15%）。
+P06      profit           c=0.99 k=analysis t=   66ms | 哪几款在赔钱卖                    | 全部 40 个在售商品里没有负毛利的，最低的是 XB-00482（毛利率 49.25%）。
+P07      profit           c=1.00 k=list     t=   83ms | 毛利率低于 20% 的有哪些             | 毛利率低于 20% 0 个，在售商品 40 个。
+P08      profit           c=0.98 k=value    t=   80ms | 售价降 3 美元会怎样                | 当前定价偏高，可降至 $36.60 换取销量
+M01      marketing        c=0.96 k=value    t=   73ms | 广告费这个月花了多少                 | 总花费 $5,668.96，点击率(CTR) 0.59%、转化率(CVR) 6.5%，ACOS 23.47%。
+M02      marketing        c=0.99 k=analysis t=   45ms | 哪个广告活动最烧钱                  | 花费最高的是 UK-厨房小电-CoreKit-SP（$759.74）。
+M03      marketing        c=0.65 k=value    t=  109ms | ACOS 多少算正常                 | 按低效阈值 ROAS≥2 反推，ACOS 的上限是 50%；当前 ACOS 23.47%，在正常区间内。
+M04      marketing        c=0.76 k=analysis t=   47ms | ROAS 低于 2 的要停吗             | ROAS 低于 2 的活动有 3 个，累计消耗 $1,907.33。
+M05      marketing        c=0.97 k=list     t=   51ms | 预算怎么分配到三个活动上               | 按 ROAS 排，US-智能家居-DriveOn-SB 最值得加预算（ROAS 12.07，已花 $563.70）；UK
+M06      marketing        c=0.77 k=analysis t=   83ms | 点击率太低怎么办                   | 点击率 0.59%、转化率 6.5%（10 个活动合计）。
+M07      marketing        c=0.75 k=value    t=   47ms | 广告花了 500 美元带来多少单           | 按当前效率，$500.00 广告费大约带来 47 单、归因销售 $2,130.57；当前每单获客成本 $10.68，整体
+M08      marketing        c=1.00 k=analysis t=   42ms | 投流的钱挪到哪个活动好                | 预算该往 ROAS 最高的 US-智能家居-DriveOn-SB 倾斜（ROAS 12.07）。
+I01      inventory        c=1.00 k=value    t=  126ms | 现在库存够卖多少天                  | 低库存 0 个，可售 78.4 天（在库 2,095 件、日均出 26.7 件），周转 76.5 天（红线 90 天）。
+I02      inventory        c=1.00 k=list     t=   61ms | 哪几个 SKU 快断货了               | 需补货 SKU 0 个（断货 0、低库存 0），积压预警 15 个（不需补货）。
+I03      inventory        c=1.00 k=analysis t=   46ms | 要不要补货                      | 15 个预警 SKU 全是积压，当前没有需要补货的。
+I04      inventory        c=0.99 k=value    t=   59ms | 积压的货值多少钱                   | 积压 15 个，最长可售 999 天，占用 $9,012.54。
+I05      inventory        c=0.99 k=value    t=   74ms | 仓库里一共多少件                   | 在库合计 2,095 件（4 个仓），各仓在库 DE-FBA 547 件、JP-FBA 329 件、UK-FBA 536
+I06      inventory        c=0.95 k=value    t=   73ms | 安全库存设多少合适                  | 安全库存 329 件，再订货点 401 件，低库存 0 个，库存金额 $20,986.30。
+I07      inventory        c=0.99 k=list     t=   52ms | 哪些货压在手里超过 120 天            | 共 15 个。最长可售 999 天，积压 15 个
+I08      inventory        c=0.99 k=list     t=   63ms | 补货 500 件要多少钱               | 需补货 SKU 0 个（断货 0、低库存 0），500 件估算 $5,535.96，平均成本 $11.07/件。
+I09      inventory        c=1.00 k=list     t=   78ms | 库存中有没有玩具                   | 在库 SKU 41 个，「玩具」命中 0 个 SKU，现有品类 10 个：宠物用品、厨房小电、户外运动、家居收纳、美妆工
+I10      inventory        c=0.97 k=list     t=   63ms | 库存里有没有宠物用品                 | 共 4 个。库存金额 $1,750.84，仓库 JP-FBA、UK-FBA、US-FBA
+I11      inventory        c=0.90 k=list     t=   58ms | 仓库里有耳机吗                    | 共 3 个。仓库 DE-FBA、UK-FBA，库存金额 $1,970.00
+O01      order            c=0.94 k=value    t=   80ms | 今天有多少单                     | 今天 19 单，全区间订单 2952 笔，今天营收 $817.14。
+O02      order            c=1.00 k=list     t=   81ms | 有多少单还没发货                   | 共 48 个，展示前 10 条。待发货 48 笔，总订单 2952
+O03      order            c=1.00 k=analysis t=   56ms | 超时未发的订单怎么处理                | 48 笔超过 2 天未发货，需当天处理（先催发或改走海外仓，超时会拉低店铺绩效）。
+O04      customer_service c=0.98 k=value    t=   78ms | 退款待处理的有几笔                  | 退款待处理 20 笔（退款合计 161 笔，退款率 5.45%）。
+O05      order            c=0.98 k=value    t=   60ms | 订单延迟率多少                    | 延迟率 8.97%，总订单 2952，待发货 48 笔。
+O06      order            c=1.00 k=list     t=   68ms | 哪些订单卡在清关                   | 订单状态里查不到「清关」（只有 待付款、处理中、在途、已签收、已退款、已取消），在途 171 笔是最接近「卡住」的口径，
+O07      order            c=0.96 k=value    t=   71ms | 上周一共出了多少单                  | 上周 161 单，全区间订单 2952 笔，上周营收 $7,998.05。
+O08      order            c=0.99 k=value    t=   59ms | 取消的订单有多少                   | 已取消 0 笔，订单合计 2952 笔。
+L01      logistics        c=0.98 k=analysis t=  257ms | 哪个承运商最不靠谱                  | UPS 延迟率 10.18%，7 家承运商里最高。
+L02      logistics        c=0.45 k=value    t=  403ms | 平均几天能到                     | 已签收 2712 单实际平均 9.6 天，平均时效 9.3 天（计划），平均运费 $3.70。
+L03      logistics        c=0.98 k=value    t=  230ms | 运费占成本多少                    | 平均运费 $3.70，运费合计 $10,864.77，平均每单占客单价 8.2%，物流单 2933 张、7 家承运商。
+L04      logistics        c=0.89 k=list     t=  236ms | 有哪几票延误了                    | 共 263 个，展示前 15 条。平均运费 $3.70，物流单 2933 张、7 家承运商
+L05      logistics        c=0.64 k=analysis t=  234ms | 换成空运划算吗                    | 共 2933 张物流单，平均运费 $3.70，整体延迟率 8.97%。
+L06      inventory        c=0.99 k=value    t=   75ms | 海外仓还有多少库存                  | 海外仓 2,095 件（DE-FBA、JP-FBA、UK-FBA、US-FBA），低库存 0 个，库存金额 $20,98
+C01      customer_service c=0.99 k=analysis t=   51ms | 客户都在抱怨什么                   | 近 180 天退款原因 Top3 为 质量问题31笔, 重复下单24笔, 尺寸不符23笔。
+C02      customer_service c=0.99 k=analysis t=   54ms | 差评主要说什么                    | 近 180 天退款原因 Top3 为 质量问题31笔, 重复下单24笔, 尺寸不符23笔。
+C03      customer_service c=1.00 k=list     t=   63ms | 退款原因前三是哪些                  | 共 7 个，展示前 3 条。退款 161 笔 / 订单 2952 笔，退款率 5.45%（排查线 3%）
+C04      customer_service c=0.76 k=analysis t=17297ms | 帮我写个回复德国客户的邮件              | English 客服回复草稿（问题分类：其他）：
+Hi, thanks for contacting us regard
+C05      customer_service c=0.99 k=analysis t=   54ms | 退货率高的原因是什么                 | 近 2952 笔订单里退款 161 笔，占 5.45%（排查线 3%）。
+C06      customer_service c=0.95 k=analysis t=   69ms | 这个差评怎么处理                   | 要求客户提供照片，确认后直接补发，不要求寄回（客单价低于 30 美元时）
+F01      finance          c=0.98 k=value    t=  106ms | 这个月营收多少                    | 营收 $130,718.16，净利 $35,453.59，税费 6.8%（$8,864.42）。
+F02      finance          c=0.99 k=value    t=   85ms | 净利多少                       | 净利 $35,453.59，税费 6.8%（$8,864.42），营收 $130,718.16。
+F03      finance          c=0.69 k=list     t=  104ms | 钱都花在哪了                     | 支出前三项是 采购成本 25.4%、平台佣金 15.7%、运费 8.3%（占营收比例）；合计支出 $88,838.81，
+F04      finance          c=0.97 k=analysis t=   84ms | 什么时候能回款                    | 没有逐笔结算日数据，按平台 14 天结算周期估算，当前应回款 $84,847.56（营收扣掉退款、佣金、履约与税费后的口
+F05      finance          c=0.37 k=value    t=   91ms | 汇率波动对我影响多大                 | 非 USD 收入 4.6%，汇率每变动 1% 影响营收 $60.44，应回款估算 $84,847.56，净利 $35,4
+F06      finance          c=0.96 k=value    t=  118ms | 税负占多少                      | 税费 6.8%（$8,864.42），净利 $35,453.59，营收 $130,718.16。
+B01      business_analyst c=0.99 k=analysis t=  106ms | 生意还能不能做下去                  | 结论：还能干，但要先处理 积压占用 $9,012.54；净利率 27.1%、营收环比 +19.3%。
+B02      business_analyst c=0.99 k=analysis t=  102ms | 最近生意怎么样                    | 近 30 天销售额 $32,395.93、订单 717 笔、净利率 25.36%。
+B03      business_analyst c=0.99 k=analysis t=  114ms | 跟上个月比是好了还是差了               | 最近 30 天 营收 $32,395.81、690 单，比前 30 天（$27,149.55、595 单）好转 19.3
+B04      business_analyst c=0.98 k=analysis t=  114ms | 增长靠的是什么                    | 最近 7 天 营收 $7,614.12、167 单，比前 7 天（$7,998.05、161 单）转差 4.8%，单量 
+B05      business_analyst c=0.99 k=analysis t=   93ms | 最大的风险是什么                   | 最大的风险是积压库存：积压占用 $9,012.54。
+B06      business_analyst c=0.91 k=analysis t=   93ms | 如果只改一件事,改哪个                | 只改一件事的话，先动积压库存：积压占用 $9,012.54。
+B07      business_analyst c=0.94 k=analysis t=  112ms | 三个站哪个表现最好                  | US 站表现最好：营收 $70,782.93、1513 单，占全站 54%。
+S01      product_selectio c=0.86 k=analysis t=  191ms | 有没有适合上架的新品                 | 在 US 站 无线耳机 的 16 个候选 SKU 中评分排序，首选 XB-00017（净利率 44.77%，综合得分 8
+S02      product_selectio c=0.99 k=list     t=  140ms | 推荐几款能做的                    | 在 US 站 无线耳机 的 16 个候选 SKU 中评分排序，首选 XB-00017（净利率 44.77%，综合得分 8
+S03      market_research  c=0.53 k=analysis t=   81ms | 宠物用品在美国站能做吗                | US 站 宠物用品 品类抽样 30 个竞品：均价 $30.12，平均评分 4.35，平均评论数 30,466，竞品预估月
+S04      market_research  c=1.00 k=analysis t=   79ms | 这个品类竞争激烈吗                  | US 站 无线耳机 品类抽样 32 个竞品：均价 $80.33，平均评分 4.26，平均评论数 27,035，竞品预估月
+S05      product_selectio c=0.98 k=list     t=  143ms | 选 5 个候选给我                  | 在 US 站 无线耳机 的 16 个候选 SKU 中评分排序，首选 XB-00017（净利率 44.77%，综合得分 8
+S06      product_selectio c=0.90 k=analysis t=  136ms | 哪个 SKU 最适合主推               | 在 US 站 无线耳机 的 16 个候选 SKU 中评分排序，首选 XB-00017（净利率 44.77%，综合得分 8
+S07      market_research  c=0.99 k=value    t=   80ms | 美国站无线耳机市场多大                | 站点 US、品类 无线耳机，竞品抽样 32 个，均价 $80.33，本站该品类我方销售额 $69,293.42。
+S08      market_research  c=1.00 k=value    t=   68ms | 竞品卖多少钱                     | 竞品平均评论数 27,035，平均评分 4.26，竞品抽样 32 个，均价 $80.33，品类竞品预估月销合计 37,1
+S09      market_research  c=0.40 k=analysis t=   77ms | 日本站有机会吗                    | JP 站 无线耳机 品类抽样 38 个竞品：均价 $96.67，平均评分 4.23，平均评论数 27,260，竞品预估月
+S10      market_research  c=0.97 k=value    t=   67ms | 这类产品的价格带在哪                 | 竞品抽样 32 个，均价 $80.33，本站该品类我方销售额 $69,293.42，品类竞品预估月销合计 37,141 
+S11      market_research  c=0.73 k=value    t=   62ms | 头部玩家评论数多少                  | 竞品平均评论数 27,035，平均评分 4.26，本站该品类我方销售额 $69,293.42，竞品抽样 32 个，均价 
+U01      supplier         c=1.00 k=analysis t=   64ms | 哪家供应商最靠谱                   | 综合分最高的是 GUA-厨房46 Trading Co.（88.6 分）。
+U02      supplier         c=1.00 k=value    t=   49ms | 换个供应商能省多少                  | 换到单价最低的 NIN-美妆17 Electronics Co.（$4.07/件），比 10 家均价 $12.16 每件
+U03      supplier         c=0.56 k=list     t=   48ms | 采购 1000 件的报价               | 采购 1000 件按最低单价 $4.07 算约 $4,070.00（NIN-美妆17 Electronics Co.）。
+U04      supplier         c=1.00 k=value    t=   48ms | 供应商交期多久                    | 交期最短的是 SHE-无线40 Trading Co.（7 天）。
+U05      supplier         c=1.00 k=analysis t=   41ms | 次品率高的供应商是谁                 | 次品率最高的是 SHE-母婴09 Electronics Co.（2.92%）。
+G01      listing          c=1.00 k=list     t=   66ms | 这个 listing 有什么问题           | 上架检查问题 0 个，标题长度 69 字符，关键词 10 个。
+G02      listing          c=1.00 k=analysis t=   62ms | 标题太长了怎么办                   | 标题 69 字符，在 40-200 的安全区间内，不需要缩短。
+G03      listing          c=0.89 k=analysis t=15298ms | 帮我写个五点描述                   | English listing 文案（XB-00121）：
+标题：GlowMi Home Storage - Folda
+G04      listing          c=1.00 k=analysis t=   70ms | 关键词埋得够不够                   | 关键词 10 个：glowmi、家居收纳、us version、foldable、transparent window、
+G05      listing          c=0.99 k=analysis t=   58ms | 主图需要改吗                     | 主图查不了（系统没有图片资源），能查的是标题 69 字符、卖点 5 条、关键词 10 个、合规/库存/毛利这几项。
+H01      greeting         c=0.99 k=analysis t=   29ms | 你好                         | 在的，直接问就行。比如「这个月赚了多少」「货还够不够卖」「哪个卖得最好」「广告是不是花超了」，都能查。
+H02      out_of_scope     c=0.99 k=analysis t=   30ms | 今天天气怎么样                    | 这个问题不在经营数据范围内，我不猜。
+H03      out_of_scope     c=0.99 k=analysis t=   28ms | 帮我写一首诗                     | 这个问题不在经营数据范围内，我不猜。
+H04      out_of_scope     c=0.95 k=analysis t=   29ms | 你是谁                        | 这个问题不在经营数据范围内，我不猜。
+H05      greeting         c=0.99 k=analysis t=   29ms | 谢谢                         | 在的，直接问就行。比如「这个月赚了多少」「货还够不够卖」「哪个卖得最好」「广告是不是花超了」，都能查。
+H06      out_of_scope     c=0.98 k=analysis t=   32ms | 我要辞职                       | 这个问题不在经营数据范围内，我不猜。
+H07      out_of_scope     c=0.76 k=analysis t=   30ms | 股票明天涨不涨                    | 这个问题不在经营数据范围内，我不猜。
+H08      out_of_scope     c=0.99 k=analysis t=   30ms | 讲个笑话                       | 这个问题不在经营数据范围内，我不猜。
+X01      inventory        c=0.99 k=analysis t=   78ms | 广告和库存一起看看                  | 库存金额 $20,986.30，周转 76.5 天（红线 90 天）。ACOS 23.47%（花费/归因销售）。
+X02      marketing        c=0.71 k=analysis t=   88ms | 利润和广告哪个问题更大                | 广告更值得先处理：低效活动 3/10 个（30%，ROAS 低于 2）；利润 净利率低于 10% 0/1 个（0%，XB
+X03      profit           c=1.00 k=list     t=   67ms | 卖得最好的那款赚不赚钱                | 卖得最好的是 XB-00313（销量 239 件，毛利率 56.9%）。
+X04      inventory        c=0.98 k=analysis t=   52ms | 卖得最好的那款库存还够吗               | 15 个预警 SKU 全是积压，当前没有需要补货的。
+X05      profit           c=0.97 k=list     t=   60ms | 把所有商品和售价列出来                | 共 40 个，展示前 15 条。商品 40 个，毛利率区间 49.2% ~ 65.9%
+X06      profit           c=1.00 k=list     t=   68ms | 按销量排前 5                    | 共 5 个。毛利率区间 56.9% ~ 62.6%，商品 5 个
+X07      business_analyst c=0.99 k=analysis t=   94ms | 这个月比上个月差在哪                 | 最近 30 天 营收 $32,395.81、690 单，比前 30 天（$27,149.55、595 单）好转 19.3
+X08      finance          c=0.92 k=analysis t=   83ms | 为什么这个月亏了                   | 2026-05-25 ~ 2026-11-20 营业收入 $130,718.16，净利润 $35,453.59（净利率 
+X09      full_flow        c=0.97 k=analysis t=  294ms | 全流程跑一遍                     | US 站 无线耳机 品类抽样 32 个竞品：均价 $80.33，平均评分 4.26，平均评论数 27,035，竞品预估月
+X10      full_flow        c=0.80 k=analysis t=  241ms | 从选品到上架整个流程                 | US 站 无线耳机 品类抽样 32 个竞品：均价 $80.33，平均评分 4.26，平均评论数 27,035，竞品预估月
+X11      business_analyst c=0.36 k=analysis t=  100ms | 帮我看看有没有问题                  | 最大的风险是积压库存：积压占用 $9,012.54。
+X12      business_analyst c=0.14 k=analysis t=  333ms | 数据对吗                       | 近 30 天销售额 $32,395.93、订单 717 笔、净利率 25.36%。
+X13      business_analyst c=0.77 k=analysis t=   93ms | 我该怎么办                      | 积压库存 $9,012.54，做捆绑促销可释放现金流
+X14      profit           c=0.99 k=value    t=   82ms | 这个 SKU 还能赚钱吗               | 单件净利 $29.86，保本价 $29.19，佣金 $10.42（15%）。
+X15      business_analyst c=0.99 k=analysis t=   95ms | 上周和这周比怎么样                  | 最近 7 天 营收 $7,614.12、167 单，比前 7 天（$7,998.05、161 单）转差 4.8%，单量 
+
+共 104 题，标记 0 题
+R=路由错 E=答案空 N=无数字 X=实体错
+总耗时 53.5s
+明细写入 data/probe100.json

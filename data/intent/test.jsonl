@@ -1,0 +1,137 @@
+{"text": "有没有要盯的指标", "labels": ["business_analyst"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "供货的那几家怎么样", "labels": ["supplier"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "一个月退多少单", "labels": ["customer_service"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "我要开个新店，从哪开始", "labels": ["full_flow"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "一件能剩几块钱", "labels": ["profit"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "哪款不赚钱，公司整体还盈利吗", "labels": ["profit", "finance"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "这个类目还能不能进，进去卖什么好", "labels": ["market_research", "product_selection"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "广告费是不是白花了", "labels": ["marketing"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "单子都发出去了没", "labels": ["order"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "买家都在抱怨什么", "labels": ["customer_service"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "整体做得怎么样", "labels": ["business_analyst"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "竞品都有哪些牌子", "labels": ["market_research"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "早上好呀", "labels": ["greeting"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "退钱的比例高吗", "labels": ["customer_service"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "谢谢啦", "labels": ["greeting"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "再铺几个新款比较好", "labels": ["product_selection"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "把不挣钱的款挑出来", "labels": ["profit"], "shape": "list", "facet": "loss", "split": "dev"}
+{"text": "哪几个广告该掐掉", "labels": ["marketing"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "哪些计划该停了", "labels": ["marketing"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "别人卖什么价", "labels": ["market_research"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "最近买卖做得怎么样", "labels": ["business_analyst"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "帮我重写一版卖点", "labels": ["listing"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "市场行情怎么样，顺便推荐几个能做的款", "labels": ["market_research", "product_selection"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "推哪款成功率最高", "labels": ["product_selection"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "我的包裹到哪了", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "标题字数够不够", "labels": ["listing"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "我想上个新类目，怎么一步步来", "labels": ["full_flow"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "广告花的钱和库存压的货都给我看看", "labels": ["marketing", "inventory"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "开店的整套动作教教我", "labels": ["full_flow"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "供应商报价和这款的毛利对一下", "labels": ["supplier", "profit"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "存货周转得快不快", "labels": ["inventory"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "这个市场还有多大空间", "labels": ["market_research"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "几家厂的交期谁快", "labels": ["supplier"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "大盘整体在涨还是在跌", "labels": ["business_analyst"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "压着没发的单子挑出来", "labels": ["order"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "这个款还有得赚吗", "labels": ["profit"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "把渠道时效排个序", "labels": ["logistics"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "差评怎么说，物流是不是也有问题", "labels": ["customer_service", "logistics"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "这个类目谁在做", "labels": ["market_research"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "哪些链接要重做", "labels": ["listing"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "你能连网吗", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "哪些 SKU 快到再订货点了", "labels": ["inventory"], "shape": "list", "facet": "general", "split": "dev"}
+{"text": "价格再往下压还有得赚吗", "labels": ["profit"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "详情写得行不行", "labels": ["listing"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "备的货会不会太多", "labels": ["inventory"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "订单履约情况，还有运费高不高", "labels": ["order", "logistics"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "哪些款已经快见底了", "labels": ["inventory"], "shape": "list", "facet": "restock", "split": "dev"}
+{"text": "待收的钱有多少", "labels": ["finance"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "走哪条渠道最省钱", "labels": ["logistics"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "发一票大概多少钱", "labels": ["logistics"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "利润都去哪了", "labels": ["finance"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "售后这块要不要加人", "labels": ["customer_service"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "你好啊，在忙吗", "labels": ["greeting"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "这款能赚多少，公司整体赚多少", "labels": ["profit", "finance"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "listing 缺什么，广告转化怎么样", "labels": ["listing", "marketing"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "换一家供货的会不会更好", "labels": ["supplier"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "关键词铺得够不够", "labels": ["listing"], "shape": "value", "facet": "general", "split": "dev"}
+{"text": "这周出单情况如何", "labels": ["order"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "这个市场挤不挤", "labels": ["market_research"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "推荐几款新品，顺便算算能赚多少", "labels": ["product_selection", "profit"], "shape": "analysis", "facet": "general", "split": "dev"}
+{"text": "差评是不是变多了", "labels": ["customer_service"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "在忙不", "labels": ["greeting"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "你能帮我看图吗", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "退款压不压得住", "labels": ["customer_service"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "拿货价大概多少", "labels": ["supplier"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "这个类目现在还能不能进", "labels": ["market_research"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "我这些货还能撑几天", "labels": ["inventory"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "物流商列表给我看看", "labels": ["logistics"], "shape": "list", "facet": "general", "split": "test"}
+{"text": "大盘怎么样，这个类目还有机会吗", "labels": ["business_analyst", "market_research"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "有哪几单还在等发货", "labels": ["order"], "shape": "list", "facet": "general", "split": "test"}
+{"text": "下一批上什么款好", "labels": ["product_selection"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "把供货商名单给我", "labels": ["supplier"], "shape": "list", "facet": "general", "split": "test"}
+{"text": "退款多不多，这个月账上赚了没", "labels": ["customer_service", "finance"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "账上回笼了多少钱", "labels": ["finance"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "讲个笑话听听", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "有没有能上的新品", "labels": ["product_selection"], "shape": "list", "facet": "general", "split": "test"}
+{"text": "附近有什么好吃的", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "运费贵不贵", "labels": ["logistics"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "推广费占销售额几成", "labels": ["marketing"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "帮我盘一下现在有多少件货", "labels": ["inventory"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "钱都压在哪儿了", "labels": ["finance"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "这条链接哪里写得不好", "labels": ["listing"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "平均几天能送到", "labels": ["logistics"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "有没有能打的候选品", "labels": ["product_selection"], "shape": "list", "facet": "general", "split": "test"}
+{"text": "成本是怎么摊的", "labels": ["profit"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "买家在说什么不好", "labels": ["customer_service"], "shape": "list", "facet": "general", "split": "test"}
+{"text": "仓库还剩多少，有没有单子发不出去", "labels": ["inventory", "order"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "经营上哪儿最拖后腿", "labels": ["business_analyst"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "你会联网搜吗", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "退款原因有哪些，财务上影响多大", "labels": ["customer_service", "finance"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "平台什么时候给我打钱", "labels": ["finance"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "发货慢不慢，快递时效怎么样", "labels": ["order", "logistics"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "广告 ACOS 多少，库存周转多少天", "labels": ["marketing", "inventory"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "工厂交期稳不稳，这款利润撑得住吗", "labels": ["supplier", "profit"], "shape": "analysis", "facet": "verdict", "split": "test"}
+{"text": "最近单量和销售额什么水平", "labels": ["business_analyst"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "仓库现在堆了多少东西", "labels": ["inventory"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "明天要开会吗", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "这波单子发得出去吗", "labels": ["order"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "哪几款卖一件亏一件", "labels": ["profit"], "shape": "list", "facet": "loss", "split": "test"}
+{"text": "还有多少单没走", "labels": ["order"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "早", "labels": ["greeting"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "一天能出多少单", "labels": ["order"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "哪家快递最拖", "labels": ["logistics"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "这款卖一个能落多少钱", "labels": ["profit"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "这个月进账多少", "labels": ["finance"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "这个标题够不够吸引人", "labels": ["listing"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "这个月收支打平了吗", "labels": ["finance"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "三十天的业绩报一下", "labels": ["business_analyst"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "整套流程帮我跑一遍", "labels": ["full_flow"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "整体业绩多少，库存周转多少", "labels": ["business_analyst", "inventory"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "库存还压着多少货没走", "labels": ["inventory"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "给我讲个故事", "labels": ["out_of_scope"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "候选里哪个分最高", "labels": ["product_selection"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "投流是不是烧太多了", "labels": ["marketing"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "标题要改，广告词也得看看", "labels": ["listing", "marketing"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "工厂那边报价多少", "labels": ["supplier"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "这一期是赚是亏", "labels": ["finance"], "shape": "analysis", "facet": "loss", "split": "test"}
+{"text": "投的钱带回来多少销售", "labels": ["marketing"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "哪几单没发，路上有没有延误的", "labels": ["order", "logistics"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "同行卖多少钱", "labels": ["market_research"], "shape": "value", "facet": "general", "split": "test"}
+{"text": "工厂给的价格贵不贵", "labels": ["supplier"], "shape": "analysis", "facet": "general", "split": "test"}
+{"text": "有没有贴钱卖的货", "labels": ["profit"], "shape": "analysis", "facet": "loss", "split": "dev"}
+{"text": "亏的那一批给我", "labels": ["profit"], "shape": "list", "facet": "loss", "split": "test"}
+{"text": "哪些款不打算留了", "labels": ["profit"], "shape": "list", "facet": "delist", "split": "dev"}
+{"text": "哪几个可以撤掉", "labels": ["profit"], "shape": "list", "facet": "delist", "split": "test"}
+{"text": "马上要断的是哪些", "labels": ["inventory"], "shape": "list", "facet": "restock", "split": "dev"}
+{"text": "哪些款得补一点", "labels": ["inventory"], "shape": "list", "facet": "restock", "split": "test"}
+{"text": "压在仓里的都是啥", "labels": ["inventory"], "shape": "list", "facet": "overstock", "split": "dev"}
+{"text": "哪些货一直没动", "labels": ["inventory"], "shape": "list", "facet": "overstock", "split": "test"}
+{"text": "卖得最火的是哪款", "labels": ["profit"], "shape": "analysis", "facet": "best", "split": "dev"}
+{"text": "按件数排第一是谁", "labels": ["profit"], "shape": "list", "facet": "best", "split": "test"}
+{"text": "这摊子还撑得下去吗", "labels": ["business_analyst"], "shape": "analysis", "facet": "verdict", "split": "dev"}
+{"text": "店里有啥隐患没", "labels": ["business_analyst"], "shape": "analysis", "facet": "verdict", "split": "test"}
+{"text": "跟前一周比是不是差了", "labels": ["business_analyst"], "shape": "analysis", "facet": "trend", "split": "dev"}
+{"text": "这几天有起色吗", "labels": ["business_analyst"], "shape": "analysis", "facet": "trend", "split": "test"}
+{"text": "这个要怎么救", "labels": ["business_analyst"], "shape": "analysis", "facet": "action", "split": "dev"}
+{"text": "给个处理思路", "labels": ["business_analyst"], "shape": "analysis", "facet": "action", "split": "test"}
