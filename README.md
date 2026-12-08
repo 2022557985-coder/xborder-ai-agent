@@ -73,6 +73,11 @@ uvicorn app.api.main:app --port 8000  # http://127.0.0.1:8000/docs
 pytest tests -q
 ```
 
+> **模型权重不进仓库。** `models/intent_clf/model.pt` 等权重（92MB/个）已被 `.gitignore` 排除。
+> 权重缺失时意图分类器会降级：`IntentClassifier.available=False`，总控退到规则路由——**功能可用，但分类准确率下降**。
+> 要跑完整能力，先训练一次：`python scripts/train_intent_clf.py`（训练数据 `data/intent/train.jsonl` 已入库）。
+> 训练指标保留在 `models/intent_clf/metrics.json`，可直接查看，不需要权重也能核对。
+
 ### 2.1 数据库初始化与迁移
 
 建表与灌数不再靠手工脚本，而是由 **Alembic 迁移 + 启动引导** 统一完成，Docker 与本地走同一条路径（`app/db/bootstrap.py`）：
